@@ -1,7 +1,7 @@
 You’ve explored the climate data!
 
-The Corvallis data show that temperatures have increased over time, while precipitation patterns vary by season. But annual precipitation totals don’t tell us the whole story.
+The Corvallis data show that annual average temperatures have increased over time, while annual precipitation has varied considerably from year to year with relatively little long-term change. But annual totals don’t tell us the whole story.
 
-What do these patterns mean for the water available to our gardens?
+How can a warmer climate affect water availability even when annual precipitation changes very little?
 
-Continue to the next Canvas page, “What Do These Trends Mean for Your Garden?”, to find out.
+Continue to the next Canvas page, “Beyond Temperature and Precipitation,” to find out.
